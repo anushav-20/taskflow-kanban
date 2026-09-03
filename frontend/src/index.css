@@ -1,0 +1,24 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { background: #0f172a; color: #e2e8f0; }
+.app { max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
+header { text-align: center; margin-bottom: 24px; }
+header h1 { font-size: 2rem; }
+header p { color: #94a3b8; margin-top: 4px; }
+.add-task-bar { display: flex; gap: 8px; margin-bottom: 28px; }
+.add-task-bar input { flex: 1; padding: 10px 14px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #fff; }
+.add-task-bar select, .add-task-bar button { padding: 10px 14px; border-radius: 8px; border: none; }
+.add-task-bar button { background: #6366f1; color: #fff; cursor: pointer; font-weight: 600; }
+.add-task-bar button:hover { background: #4f46e5; }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.column { background: #1e293b; border-radius: 12px; padding: 14px; min-height: 400px; }
+.column h2 { font-size: 1rem; margin-bottom: 12px; color: #a5b4fc; }
+.card { background: #0f172a; border-left: 4px solid #6366f1; border-radius: 8px; padding: 12px; margin-bottom: 10px; cursor: grab; }
+.card.priority-high { border-left-color: #ef4444; }
+.card.priority-medium { border-left-color: #f59e0b; }
+.card.priority-low { border-left-color: #10b981; }
+.card-title { font-weight: 600; margin-bottom: 4px; }
+.card p { font-size: 0.85rem; color: #94a3b8; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.badge { font-size: 0.7rem; text-transform: uppercase; background: #334155; padding: 2px 8px; border-radius: 999px; }
+.card-footer button { background: transparent; border: none; color: #94a3b8; cursor: pointer; }
+.card-footer button:hover { color: #ef4444; }
