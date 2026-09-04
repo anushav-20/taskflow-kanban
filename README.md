@@ -28,12 +28,6 @@ taskflow-kanban/
  `-- vite.config.js
 ```
 
-## Screenshots
-
-Add your own screenshots here once you run the app locally - for example,
-the main dashboard view and one key interaction (e.g. a completed action or
-a filled-in result). Save images under an `images/` folder and reference them
-like: `![Dashboard](images/dashboard.png)`
 
 ## Getting Started
 
